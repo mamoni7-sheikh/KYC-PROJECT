@@ -240,8 +240,15 @@ cd frontend
 npm install
 npm run dev
 ```
+<img width="877" height="920" alt="Screenshot 2025-12-10 161622" src="https://github.com/user-attachments/assets/452a66f9-491f-419d-88d7-a7401e2baad6" />
+
+<img width="842" height="901" alt="Screenshot 2025-12-10 161635" src="https://github.com/user-attachments/assets/a9af3734-7f27-4624-94de-657a4bd9b9c3" />
+
+<img width="905" height="847" alt="Screenshot 2025-12-10 161646" src="https://github.com/user-attachments/assets/910b11c5-231c-4ee9-9ddd-07b61bd97d20" />
 
 Runs at → **[http://127.0.0.1:5173](http://127.0.0.1:5173)**
+
+
 
 ---
 
